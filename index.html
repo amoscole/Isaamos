@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IsaAmos Cleaning Services — Schoonmaakhulp in Amsterdam</title>
+<meta name="description" content="Schoonmaak aan huis in Amsterdam van Isabel en Amos: €32,50 per uur, minimaal 2 uur. Ook voor Airbnb, trappenhuis, kantoor, horecakeuken en opleverschoonmaak.">
+<style>
+:root{--ia-inkt:#1a1a2e;--ia-blauw:#0057b8;--ia-groen:#c8f169;--ia-groen-diep:#a8d94a;--ia-wit:#ffffff;--ia-lucht:#f6f7f8;--ia-waas:#eef0f2;--ia-grijs:#666;--ia-lijn:#e0e0e0;--ia-marge:20px;--ia-breedte:1240px}
+*{margin:0;padding:0;box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+body{background:var(--ia-wit);color:var(--ia-inkt);line-height:1.6;font-size:18px}
+a{color:inherit}
+.ia-kop{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid #eee}
+.ia-kop__rij{display:flex;align-items:center;gap:1rem;width:min(100% - 40px,1240px);min-height:64px;margin:auto}
+.ia-kop__logo img{height:36px;width:auto}
+.ia-knop{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:52px;padding:.75rem 1.6rem;border-radius:999px;background:var(--ia-groen);color:var(--ia-inkt);font-size:17px;font-weight:600;text-decoration:none}
+.ia-knop--groot{min-height:60px;padding:.9rem 2rem;font-size:19px}
+.wrap{width:min(100% - 40px,1240px);margin:auto}
+.ia-opening{display:grid;gap:2rem;padding:2rem 0 4rem}
+.ia-opening__wat{display:block;margin-bottom:.8rem;font-size:17px;font-weight:600;color:var(--ia-blauw)}
+.ia-opening__regel{display:block;font-size:clamp(2.5rem,9vw,4.25rem);font-weight:500;line-height:1.02;letter-spacing:-.03em}
+.ia-opening__intro{max-width:31rem;margin-top:1.25rem;font-size:19px}
+.ia-opening__actie{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.75rem;align-items:center}
+.ia-opening__prijs{font-size:16px;color:var(--ia-grijs)}
+.ia-opening__prijs strong{font-size:19px;color:var(--ia-inkt);display:block}
+.ia-huis{position:relative;aspect-ratio:1.3;overflow:hidden}
+.ia-huis img{width:100%;height:100%;object-fit:cover}
+.ia-thuis{padding:4rem 0;background:var(--ia-lucht)}
+.ia-thuis__rij{display:grid;gap:2.5rem}
+.ia-thuis__foto{width:100%;aspect-ratio:4/5;object-fit:cover}
+.ia-kop-2{font-size:clamp(2rem,5vw,3.5rem);font-weight:500;line-height:1.04;letter-spacing:-.02em}
+.ia-lood{font-size:20px;margin-top:1rem}
+.ia-prijs{display:grid;gap:1.5rem;padding:2rem;background:#fff}
+.ia-prijs__kop{font-size:28px;font-weight:500}
+.ia-keuze legend{font-weight:600;margin-bottom:.7rem}
+.ia-keuze__opties{display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--ia-lucht);flex-wrap:wrap}
+.ia-keuze__optie{flex:1;text-align:center}
+.ia-keuze__optie input{display:none}
+.ia-keuze__optie span{display:block;padding:12px 10px;border-radius:999px;cursor:pointer}
+.ia-keuze__optie input:checked+span{background:var(--ia-inkt);color:#fff}
+.ia-som__regel{display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid var(--ia-lijn)}
+.ia-som__regel--totaal{border-top:2px solid var(--ia-inkt);font-weight:600}
+.ia-som__regel--totaal dd{font-size:48px;font-weight:500}
+.ia-vast{padding:4rem 0}
+.ia-vast__vlak{display:grid;gap:2rem;padding:2.5rem;background:#1a1a2e;color:#fff}
+.ia-vast__vlak h2{color:#fff}
+.ia-vast__wie{color:var(--ia-groen);font-weight:600}
+.ia-vast__lijst li{padding:12px 0;border-top:1px solid #444;list-style:none;font-size:22px}
+.ia-meer{padding:4rem 0}
+.ia-lijst__dienst{display:grid;gap:.5rem;padding:1.75rem 0;border-top:1px solid var(--ia-lijn)}
+.ia-lijst__naam{font-size:24px;font-weight:500}
+.ia-lijst__naam a{color:inherit;text-decoration:underline;text-decoration-color:var(--ia-groen);text-decoration-thickness:2px}
+.ia-lijst__tekst{color:var(--ia-grijs);max-width:30rem}
+.ia-lijst__prijs strong{font-size:48px;font-weight:500;display:block}
+.ia-meer__foto,.ia-persoon__foto{width:100%;aspect-ratio:4/5;object-fit:cover}
+.ia-persoon{padding:4rem 0;background:var(--ia-lucht)}
+.ia-persoon__rij{display:grid;gap:2.5rem}
+.ia-duo{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin:1rem 0}
+.ia-duo__wie{border-top:4px solid var(--ia-groen);padding-top:12px}
+.ia-duo__wie+.ia-duo__wie{border-top-color:var(--ia-blauw)}
+.ia-duo dt{font-size:24px;font-weight:500}
+.ia-duo dd{color:var(--ia-grijs);margin-top:6px}
+.ia-contact{padding:4rem 0;background:var(--ia-waas)}
+.ia-contact__rij{display:grid;gap:3rem}
+.ia-stappen{list-style:none;counter-reset:stap;display:grid;gap:1.4rem;margin-top:1.5rem}
+.ia-stappen li{display:grid;grid-template-columns:2.75rem 1fr;counter-increment:stap}
+.ia-stappen li:before{content:counter(stap);font-size:32px;font-weight:500;color:var(--ia-blauw)}
+.ia-ballon{max-width:32rem;padding:1rem 1.3rem;border-radius:6px 22px 22px;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.ia-voet{padding:3.5rem 0 1.5rem}
+.ia-voet__logo{width:168px}
+.ia-voet__links{display:grid;gap:.25rem;margin-top:1rem}
+.ia-voet__links a{display:block;padding:10px 0}
+@media(min-width:1000px){.ia-opening{grid-template-columns:5fr 6.6fr;align-items:center}.ia-thuis__rij{grid-template-columns:5fr 7fr;grid-template-areas:"foto tekst" "foto prijs"}.ia-thuis__foto{grid-area:foto;height:100%}.ia-thuis__tekst{grid-area:tekst}.ia-prijs{grid-area:prijs}.ia-meer__rij{display:grid;grid-template-columns:7fr 5fr;gap:4rem}.ia-persoon__rij{grid-template-columns:5fr 7fr;align-items:center}.ia-contact__rij{grid-template-columns:1fr 1fr}.ia-voet__rij{display:grid;grid-template-columns:1.4fr 1fr auto;gap:3rem}}
+</style>
+</head>
+<body>
+<header class="ia-kop"><div class="ia-kop__rij"><a href="/"><img src="https://isaamos-preview.vercel.app/logo/isaamos-logo-liggend.webp" alt="IsaAmos" height="36"></a><a style="margin-left:auto" href="https://wa.me/31685388469?text=Hoi!%20Ik%20heb%20een%20vraag%20over%20schoonmaak%20in%20Amsterdam." class="ia-knop" target="_blank">Stuur een WhatsApp</a></div></header>
+<main>
+<section class="ia-opening wrap"><div><h1><span class="ia-opening__wat">Schoonmaak aan huis in Amsterdam</span><span class="ia-opening__regel">Een schoon huis</span><span class="ia-opening__regel">Meer tijd voor jezelf</span></h1><p class="ia-opening__intro">Wij zijn Isabel en Amos. We maken regelmatig bij je schoon, en afspreken doe je gewoon via WhatsApp.</p><div class="ia-opening__actie"><a href="https://wa.me/31685388469?text=Hoi!%20Ik%20zoek%20regelmatig%20schoonmaak%20voor%20mijn%20huis%20in%20Amsterdam." class="ia-knop ia-knop--groot" target="_blank">Stuur een WhatsApp</a><p class="ia-opening__prijs"><strong>Vanaf €65 per bezoek</strong><span>met eigen schoonmaakmaterialen</span></p></div></div><div class="ia-huis"><img src="https://isaamos-preview.vercel.app/fotos/woonkamer-1600.webp" alt="Woonkamer"></div></section>
+<section class="ia-thuis"><div class="wrap ia-thuis__rij"><img src="https://isaamos-preview.vercel.app/fotos/schoonmaken-1000.webp" class="ia-thuis__foto" alt="Schoonmaken"><div class="ia-thuis__tekst"><h2 class="ia-kop-2">Regelmatige schoonmaak, heldere prijs</h2><p class="ia-lood">We spreken samen af wat er bij jou thuis moet gebeuren, hoe lang dat duurt en op welke dag. Daarna maken we je huis regelmatig schoon, en weet je vooraf precies wat je betaalt.</p></div><div class="ia-prijs"><h3 class="ia-prijs__kop">Wat je per bezoek betaalt</h3><fieldset class="ia-keuze" style="border:0"><legend>Hoeveel uur per keer?</legend><div class="ia-keuze__opties"><label class="ia-keuze__optie"><input type="radio" name="uren" value="2" checked><span>2 uur</span></label><label class="ia-keuze__optie"><input type="radio" name="uren" value="3"><span>3 uur</span></label><label class="ia-keuze__optie"><input type="radio" name="uren" value="4"><span>4 uur</span></label><label class="ia-keuze__optie"><input type="radio" name="uren" value="5"><span>5 uur</span></label></div></fieldset><fieldset class="ia-keuze" style="border:0"><legend>Wie zorgt voor de schoonmaakmaterialen?</legend><div class="ia-keuze__opties"><label class="ia-keuze__optie"><input type="radio" name="mat" value="zelf" checked><span>Ik zelf</span></label><label class="ia-keuze__optie"><input type="radio" name="mat" value="wij"><span>Jullie</span></label></div></fieldset><dl><div class="ia-som__regel"><dt><span id="urenTekst">2</span> uur × €32,50</dt><dd id="subTotaal">€65,00</dd></div><div class="ia-som__regel"><dt>Materialen van jou</dt><dd id="matPrijs">€0,00</dd></div><div class="ia-som__regel ia-som__regel--totaal"><dt>Per bezoek</dt><dd id="totaal">€65,00</dd></div></dl><p style="color:#666">Een afspraak duurt minimaal 2 uur. Alle prijzen zijn inclusief btw.</p><a id="waLink" href="https://wa.me/31685388469" class="ia-knop" target="_blank">Stuur een WhatsApp</a></div></div></section>
+<section class="ia-vast"><div class="wrap"><div class="ia-vast__vlak"><div><span class="ia-vast__wie">Vaste klanten</span><h2 class="ia-kop-2">Vaste schoonmaak, vaste afspraken</h2><p style="margin-top:1rem">Op zoek naar regelmatige schoonmaak? We bieden dagelijkse en wekelijkse schoonmaakcontracten voor woningen, trappenhuizen, Airbnb-appartementen en kantoren.</p></div><div><ul class="ia-vast__lijst"><li>Een vaste schoonmaker</li><li>Vaste schoonmaakdagen</li><li>Een vast bedrag per maand</li></ul><p>Zo weet je precies waar je aan toe bent, zonder verrassingen.</p><a href="https://wa.me/31685388469?text=Hoi!%20Ik%20ben%20geïnteresseerd%20in%20een%20vast%20schoonmaakcontract." class="ia-knop" target="_blank" style="margin-top:1rem">Vraag een maandprijs aan via WhatsApp</a></div></div></div></section>
+<section class="ia-meer"><div class="wrap ia-meer__rij"><div><h2 class="ia-kop-2">Wat we nog meer schoonmaken</h2><div style="margin-top:2rem"><div class="ia-lijst__dienst"><h3 class="ia-lijst__naam">Airbnb en short stay</h3><p class="ia-lijst__tekst">Tussen check-out en check-in maken we je appartement in Amsterdam klaar voor de volgende gasten, voor één vast bedrag.</p><p class="ia-lijst__prijs"><strong>€65</strong> all-in per appartement, inclusief btw</p><a href="https://wa.me/31685388469?text=Hoi!%20Ik%20zoek%20schoonmaak%20voor%20mijn%20Airbnb" class="ia-knop" target="_blank">Stuur een WhatsApp over je Airbnb</a></div><div class="ia-lijst__dienst"><h3 class="ia-lijst__naam">Trappenhuisschoonmaak</h3><p class="ia-lijst__tekst">Een schoon trappenhuis in Amsterdam, voor een vaste prijs per maat.</p><p class="ia-lijst__prijs"><strong>Klein €35 - Middel €50 - Groot €65</strong> inclusief btw</p><a href="https://wa.me/31685388469?text=Hoi!%20Ik%20zoek%20schoonmaak%20voor%20ons%20trappenhuis" class="ia-knop" target="_blank">Stuur een WhatsApp over je trappenhuis</a></div><div class="ia-lijst__dienst"><h3 class="ia-lijst__naam">Kantoorschoonmaak</h3><p class="ia-lijst__tekst">Voor kleine kantoren, studio's en praktijkruimtes in Amsterdam, wekelijks of eenmalig.</p><p class="ia-lijst__prijs"><strong>Prijs op aanvraag</strong></p><a href="https://wa.me/31685388469?text=Hoi!%20Ik%20zoek%20schoonmaak%20voor%20ons%20kantoor" class="ia-knop" target="_blank">Stuur een WhatsApp over je kantoor</a></div><div class="ia-lijst__dienst"><h3 class="ia-lijst__naam">Professionele keukenschoonmaak</h3><p class="ia-lijst__tekst">Voor restaurants en cafés in Amsterdam: we maken je keuken grondig schoon, halen het vet weg en reinigen de ovens.</p><p class="ia-lijst__prijs"><strong>€40</strong> per uur, inclusief btw</p><a href="https://wa.me/31685388469?text=Hoi!%20Ik%20zoek%20professionele%20keukenschoonmaak" class="ia-knop" target="_blank">Stuur een WhatsApp over je keuken</a></div><div class="ia-lijst__dienst"><h3 class="ia-lijst__naam">Opleverschoonmaak</h3><p class="ia-lijst__tekst">Na de bouw of een verbouwing in Amsterdam halen we het stof en de verfresten weg.</p><p class="ia-lijst__prijs"><strong>€50 / uur - €3,50–€7,50 / m²</strong> inclusief btw</p><a href="https://wa.me/31685388469?text=Hoi!%20Ik%20zoek%20opleverschoonmaak" class="ia-knop" target="_blank">Stuur een WhatsApp over je oplevering</a></div></div></div><img src="https://isaamos-preview.vercel.app/fotos/slaapkamer-1000.webp" class="ia-meer__foto" alt="Slaapkamer"></div></section>
+<section class="ia-persoon"><div class="wrap ia-persoon__rij"><img src="https://isaamos-preview.vercel.app/fotos/portret-1000.webp" class="ia-persoon__foto" alt="Isabel"><div><h2 class="ia-kop-2">Isabel plant, Amos maakt schoon</h2><p class="ia-lood">Samen zijn we IsaAmos: onze voornamen in één woord. We begonnen omdat we zagen dat er in Amsterdam vraag is naar schoonmaak aan huis die je kunt vertrouwen.</p><dl class="ia-duo"><div class="ia-duo__wie"><dt>Isabel</dt><dd>De planning, het contact met jou en de kwaliteit</dd></div><div class="ia-duo__wie"><dt>Amos</dt><dd>Het schoonmaken zelf en de materialen</dd></div></dl><p>Wat we belangrijk vinden: direct en persoonlijk contact, op tijd komen, professioneel en schoon materiaal, heldere prijzen en respect voor je huis.</p></div></div></section>
+<section class="ia-contact"><div class="wrap ia-contact__rij"><div><h2 class="ia-kop-2">Begin met een WhatsApp-bericht</h2><ol class="ia-stappen"><li><strong>Stuur een WhatsApp</strong><span>Vertel waar je schoonmaak voor zoekt.</span></li><li><strong>Spreek het af met Isabel</strong><span>Wat er moet gebeuren, hoe lang dat duurt en wanneer.</span></li><li><strong>Amos komt schoonmaken</strong><span>Op de afgesproken dag.</span></li></ol><p style="margin-top:1.5rem;max-width:30rem">We werken in Amsterdam. Twijfel je of dat ook voor jouw buurt geldt? Vraag het gerust.</p></div><div><p class="ia-ballon">Hoi! Ik zoek regelmatig schoonmaak voor mijn huis in Amsterdam, ongeveer 2 uur per keer. De schoonmaakmaterialen heb ik zelf. Kunnen we iets afspreken?</p><a href="https://wa.me/31685388469" class="ia-knop ia-knop--groot" target="_blank" style="margin-top:1rem">Stuur dit bericht via WhatsApp</a></div></div></section>
+</main>
+<footer class="ia-voet"><div class="wrap ia-voet__rij"><div><img src="https://isaamos-preview.vercel.app/logo/isaamos-logo.webp" class="ia-voet__logo" alt="IsaAmos"><p style="margin-top:1rem;max-width:24rem">Van Isabel en Amos. Schoonmaak in Amsterdam: aan huis, voor je Airbnb, trappenhuis, kantoor of horecakeuken, en na een verbouwing.</p></div><div class="ia-voet__links"><a href="#">Schoonmaak aan huis</a><a href="#">Airbnb-schoonmaak</a><a href="#">Trappenhuisschoonmaak</a><a href="#">Kantoorschoonmaak</a><a href="#">Keukenschoonmaak</a><a href="#">Opleverschoonmaak</a><a href="#">Contact</a></div><a href="https://wa.me/31685388469" class="ia-knop" target="_blank">Stuur een WhatsApp</a></div><div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--ia-lijn);color:#666"><p>© IsaAmos Cleaning Services.</p><p>Alle foto's behalve het portret van Isabel zijn sfeerbeelden.</p></div></footer>
+<script>
+function fmt(n){return '€'+n.toFixed(2).replace('.',',')}
+function update(){let uren=parseInt(document.querySelector('input[name="uren"]:checked').value);let mat=document.querySelector('input[name="mat"]:checked').value;let matPrijs=mat==='wij'?12.5:0;let sub=uren*32.5;let tot=sub+matPrijs;document.getElementById('urenTekst').textContent=uren;document.getElementById('subTotaal').textContent=fmt(sub);document.getElementById('matPrijs').textContent=fmt(matPrijs);document.getElementById('totaal').textContent=fmt(tot);let msg='Hoi! Ik zoek regelmatig schoonmaak voor mijn huis in Amsterdam, ongeveer '+uren+' uur per keer. De schoonmaakmaterialen '+(mat==='wij'?'hebben jullie':'heb ik zelf')+'. Kunnen we iets afspreken?';document.getElementById('waLink').href='https://wa.me/31685388469?text='+encodeURIComponent(msg)}
+document.querySelectorAll('input[name="uren"],input[name="mat"]').forEach(i=>i.addEventListener('change',update));update();
+</script>
+</body>
+</html>
