@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IsaAmos Cleaning Services - Schoonmaak in Amsterdam</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;color:#0A355E;background:#fff}
+a{text-decoration:none;color:inherit}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:#fff;position:sticky;top:0;z-index:100;box-shadow:0 1px 0 #eee}
+.logo{display:flex;align-items:center;gap:8px}
+.logo img{height:42px;width:auto}
+.logo b{font-size:19px;line-height:1;color:#0A3D6E;letter-spacing:.5px}
+.logo span{font-size:9px;color:#7AC142;letter-spacing:1.5px;font-weight:700}
+.menu-btn{font-weight:700;font-size:17px;display:flex;gap:8px;align-items:center;background:none;border:0;cursor:pointer;color:#0A355E}
+.hero{background:#EAF7E0;padding:32px 20px 28px}
+.hero h1{font-size:38px;line-height:1.05;font-weight:800;color:#0A355E;letter-spacing:-.5px}
+.hero h1 em{font-family:'Playfair Display',serif;font-weight:700}
+.steps{margin-top:28px;display:flex;flex-direction:column;gap:22px}
+.step{display:flex;gap:16px}
+.step .num{font-size:32px;font-weight:800;color:#0A5AA0;line-height:1;min-width:30px}
+.step h3{font-size:17px;font-weight:700}
+.step p{font-size:15px;line-height:1.5;color:#24465F;margin-top:3px}
+.divider{height:1px;background:#D6E8C8;margin:26px 0 20px}
+.hero p.small{font-size:16px;line-height:1.55;color:#1A3A52}
+.hero p.label{font-weight:700;margin-top:24px;margin-bottom:12px}
+.pills{background:#fff;border-radius:18px;padding:6px;display:grid;grid-template-columns:1fr 1fr;gap:6px;box-shadow:0 4px 20px rgba(0,0,0,.06)}
+.pill{padding:13px 8px;text-align:center;border-radius:13px;font-weight:600;font-size:15px;cursor:pointer;border:0;background:transparent}
+.pill.active{background:#0A3D6E;color:#fff}
+.section{padding:32px 20px}
+.section h2{font-size:30px;line-height:1.15;font-weight:800;color:#0A355E}
+.section h2 em{font-family:'Playfair Display',serif}
+.card{background:#F6F9F2;border-radius:20px;padding:20px;margin-top:18px}
+.card img{width:100%;border-radius:14px;height:190px;object-fit:cover}
+.price{font-size:32px;font-weight:800;margin:14px 0 4px}
+.price small{font-size:14px;font-weight:400;color:#666}
+.btn{display:block;text-align:center;background:#25D366;color:#fff;font-weight:700;padding:16px;border-radius:999px;margin-top:14px;font-size:16px}
+.btn-blue{background:#0A3D6E}
+.btn-outline{background:#fff;color:#0A3D6E;border:2px solid #0A3D6E}
+.calc{background:#fff;border:1px solid #E6E6E6;border-radius:20px;padding:20px;margin-top:16px}
+.calc label{font-weight:700;font-size:14px}
+.calc input[type=range]{width:100%;margin:12px 0}
+.calc-row{display:flex;justify-content:space-between;font-size:14px;color:#555}
+.calc-total{font-size:28px;font-weight:800;margin-top:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.service{background:#EEF6E8;border-radius:16px;padding:16px;text-align:center}
+.service b{font-size:14px}
+.service p{font-size:13px;color:#555;margin-top:4px}
+footer{background:#0A355E;color:#fff;padding:32px 20px;text-align:center}
+footer img{width:150px;background:#fff;border-radius:14px;padding:10px}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <a class="logo" href="#"><img src="https://isaamos-preview.vercel.app/logo/isaamos-logo.webp" alt="IsaAmos"><div><b>ISAAMOS</b><br><span>CLEANING SERVICES</span></div></a>
+  <button class="menu-btn" onclick="document.getElementById('menu').style.display='flex'">☰ &nbsp;Menu</button>
+</div>
+
+<div id="menu" style="display:none;position:fixed;inset:0;background:#0A355E;z-index:200;flex-direction:column;padding:24px">
+  <div style="display:flex;justify-content:space-between;color:#fff"><b style="font-size:20px">ISAAMOS</b><button onclick="document.getElementById('menu').style.display='none'" style="background:#fff;border:0;padding:8px 14px;border-radius:999px;font-weight:700">✕ Sluit</button></div>
+  <a href="#hoe" onclick="document.getElementById('menu').style.display='none'" style="color:#fff;font-size:24px;font-weight:700;margin-top:40px">Hoe het werkt</a>
+  <a href="#prijs" onclick="document.getElementById('menu').style.display='none'" style="color:#fff;font-size:24px;font-weight:700;margin-top:18px">Prijs berekenen</a>
+  <a href="#diensten" onclick="document.getElementById('menu').style.display='none'" style="color:#fff;font-size:24px;font-weight:700;margin-top:18px">Diensten</a>
+  <a href="https://wa.me/31612345678" style="background:#25D366;color:#fff;text-align:center;padding:16px;border-radius:999px;font-weight:700;margin-top:30px">Stuur een WhatsApp</a>
+</div>
+
+<div class="hero" id="hoe">
+  <h1>Begin met een<br><em>WhatsApp-bericht</em></h1>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><div><h3>Stuur een WhatsApp</h3><p>Vertel waar je schoonmaak voor zoekt.</p></div></div>
+    <div class="step"><div class="num">2</div><div><h3>Spreek het af met Isabel</h3><p>Wat er moet gebeuren, hoe lang dat duurt en wanneer.</p></div></div>
+    <div class="step"><div class="num">3</div><div><h3>Amos komt schoonmaken</h3><p>Op de afgesproken dag.</p></div></div>
+  </div>
+  <div class="divider"></div>
+  <p class="small">We werken in Amsterdam. Twijfel je of dat ook voor jouw buurt geldt? Vraag het gerust.</p>
+  <p class="label">Waar zoek je schoonmaak voor?</p>
+  <div class="pills">
+    <button class="pill active" onclick="setType(this,'Mijn huis')">Mijn huis</button>
+    <button class="pill" onclick="setType(this,'Mijn 【entity-Airbnb¦canonical_name=Airbnb】')">Mijn 【entity-Airbnb¦canonical_name=Airbnb】</button>
+    <button class="pill" onclick="setType(this,'Ons trappenhuis')">Ons trappenhuis</button>
+    <button class="pill" onclick="setType(this,'Ons kantoor')">Ons kantoor</button>
+  </div>
+</div>
+
+<div class="section">
+  <h2>Een schoon huis,<br><em>Meer tijd voor jezelf</em></h2>
+  <p style="margin-top:12px;line-height:1.6;color:#333">Wij zijn Isabel en Amos. Isabel regelt alles via WhatsApp. Amos komt schoonmaken. Simpel, eerlijk en zonder gedoe.</p>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=900&q=80" alt="Schone woonkamer">
+    <div style="display:flex;gap:8px;margin-top:12px"><span style="background:#EAF7E0;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600">✓ Vaste schoonmaker</span><span style="background:#EAF7E0;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600">✓ Zonder contract</span></div>
+    <p style="font-size:22px;font-weight:800;margin-top:12px">Vanaf €65 per bezoek</p>
+    <p style="color:#666;font-size:14px">2 uur • Inclusief schoonmaakmiddelen</p>
+    <a class="btn" href="https://wa.me/31612345678?text=Hoi%20Isabel!%20Ik%20wil%20graag%20een%20schoonmaak%20boeken.">Stuur een WhatsApp →</a>
+  </div>
+</div>
+
+<div class="section" id="prijs" style="background:#F6F9F2">
+  <h2>Bereken je <em>prijs</em></h2>
+  <p style="margin-top:8px;color:#555">Sleep en zie direct je prijs. Geen verrassingen.</p>
+  <div class="calc">
+    <label>Hoeveel uur? <span id="uurLabel" style="color:#0A5AA0">2 uur</span></label>
+    <input type="range" id="uren" min="2" max="6" step="1" value="2" oninput="updatePrijs()">
+    <div class="calc-row"><span>2 uur</span><span>6 uur</span></div>
+    <label style="display:block;margin-top:16px">Hoe vaak?</label>
+    <div style="display:flex;gap:8px;margin-top:8px">
+      <button class="pill active" style="border:1px solid #ddd;flex:1" onclick="setFreq(this,1)">Eenmalig</button>
+      <button class="pill" style="border:1px solid #ddd;flex:1" onclick="setFreq(this,0.9)">Wekelijks -10%</button>
+      <button class="pill" style="border:1px solid #ddd;flex:1" onclick="setFreq(this,0.95)">2-wekelijks -5%</button>
+    </div>
+    <div class="calc-total">€<span id="totaal">65,00</span> <small style="font-size:14px;font-weight:400">per bezoek</small></div>
+    <p style="font-size:13px;color:#666">€32,50 per uur • Inclusief middelen • <span id="typeLabel">Mijn huis</span></p>
+    <a class="btn btn-blue" href="https://wa.me/31612345678">Boek voor deze prijs →</a>
+  </div>
+</div>
+
+<div class="section" id="diensten">
+  <h2>Wat we <em>schoonmaken</em></h2>
+  <div class="grid">
+    <div class="service"><div style="font-size:28px">🏠</div><b>Woonhuis</b><p>Wekelijks of eenmalig</p></div>
+    <div class="service"><div style="font-size:28px">🛏️</div><b>【entity-Airbnb¦canonical_name=Airbnb】</b><p>Tussen gasten door</p></div>
+    <div class="service"><div style="font-size:28px">🏢</div><b>Kantoor</b><p>Netjes voor maandag</p></div>
+    <div class="service"><div style="font-size:28px">🏘️</div><b>Trappenhuis</b><p>Voor VvE's</p></div>
+  </div>
+  <a class="btn btn-outline" href="https://wa.me/31612345678">Vraag of jouw buurt erbij zit →</a>
+</div>
+
+<footer>
+  <img src="https://isaamos-preview.vercel.app/logo/isaamos-logo.webp" alt="IsaAmos Logo">
+  <p style="margin-top:14px;font-weight:700">ISAAMOS CLEANING SERVICES</p>
+  <p style="font-size:14px;opacity:.8;margin-top:4px">Amsterdam • Isabel & Amos<br>WhatsApp: +31 6 12345678</p>
+  <p style="font-size:12px;opacity:.6;margin-top:16px">© 2026 IsaAmos Cleaning Services</p>
+</footer>
+
+<script>
+let freq=1, type="Mijn huis";
+function updatePrijs(){
+  let u=document.getElementById('uren').value;
+  document.getElementById('uurLabel').innerText=u+" uur";
+  let p=u*32.5*freq;
+  document.getElementById('totaal').innerText=p.toFixed(2).replace('.',',');
+}
+function setFreq(el,f){freq=f;document.querySelectorAll('#prijs .pill').forEach(b=>b.classList.remove('active'));el.classList.add('active');updatePrijs();}
+function setType(el,t){type=t;document.getElementById('typeLabel').innerText=t;document.querySelectorAll('.hero .pill').forEach(b=>b.classList.remove('active'));el.classList.add('active');}
+</script>
+</body>
+</html>
